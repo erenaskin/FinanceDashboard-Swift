@@ -1,0 +1,824 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5B76389A2F01C88E00717C54 /* FinanceDashboardAPI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B7638992F01C88E00717C54 /* FinanceDashboardAPI.framework */; };
+		5B76389B2F01C88E00717C54 /* FinanceDashboardAPI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5B7638992F01C88E00717C54 /* FinanceDashboardAPI.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		5BCD88D72F02CF8B0027A709 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5BCD88D62F02CF8B0027A709 /* WidgetKit.framework */; };
+		5BCD88D92F02CF8B0027A709 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5BCD88D82F02CF8B0027A709 /* SwiftUI.framework */; };
+		5BCD88EA2F02CF8D0027A709 /* FinanceWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5BCD88D52F02CF8B0027A709 /* FinanceWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5BCD88F62F02D1E00027A709 /* FinanceDashboardAPI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5BCD88F52F02D1E00027A709 /* FinanceDashboardAPI.framework */; };
+		5BCD88F72F02D1E00027A709 /* FinanceDashboardAPI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5BCD88F52F02D1E00027A709 /* FinanceDashboardAPI.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5B7638572F01C7E900717C54 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5B7638382F01C7E800717C54 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5B76383F2F01C7E800717C54;
+			remoteInfo = FinanceDashboardApp;
+		};
+		5B7638612F01C7E900717C54 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5B7638382F01C7E800717C54 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5B76383F2F01C7E800717C54;
+			remoteInfo = FinanceDashboardApp;
+		};
+		5BCD88E82F02CF8D0027A709 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5B7638382F01C7E800717C54 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5BCD88D42F02CF8B0027A709;
+			remoteInfo = FinanceWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5B76389C2F01C88E00717C54 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				5B76389B2F01C88E00717C54 /* FinanceDashboardAPI.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BCD88EF2F02CF8D0027A709 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5BCD88EA2F02CF8D0027A709 /* FinanceWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BCD88F82F02D1E00027A709 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				5BCD88F72F02D1E00027A709 /* FinanceDashboardAPI.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		5B7638402F01C7E800717C54 /* FinanceDashboardApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinanceDashboardApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B7638562F01C7E900717C54 /* FinanceDashboardAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanceDashboardAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B7638602F01C7E900717C54 /* FinanceDashboardAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanceDashboardAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B7638992F01C88E00717C54 /* FinanceDashboardAPI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = FinanceDashboardAPI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BCD88D52F02CF8B0027A709 /* FinanceWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FinanceWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BCD88D62F02CF8B0027A709 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		5BCD88D82F02CF8B0027A709 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		5BCD88F22F02CFEB0027A709 /* FinanceWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FinanceWidgetExtension.entitlements; sourceTree = "<group>"; };
+		5BCD88F52F02D1E00027A709 /* FinanceDashboardAPI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = FinanceDashboardAPI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5B7638682F01C7E900717C54 /* Exceptions for "FinanceDashboardApp" folder in "FinanceDashboardApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5B76383F2F01C7E800717C54 /* FinanceDashboardApp */;
+		};
+		5BCD88EE2F02CF8D0027A709 /* Exceptions for "FinanceWidget" folder in "FinanceWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5BCD88D42F02CF8B0027A709 /* FinanceWidgetExtension */;
+		};
+		5BCD88F42F02D1890027A709 /* Exceptions for "FinanceDashboardApp" folder in "FinanceWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				WishlistManager.swift,
+			);
+			target = 5BCD88D42F02CF8B0027A709 /* FinanceWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5B7638422F01C7E800717C54 /* FinanceDashboardApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5B7638682F01C7E900717C54 /* Exceptions for "FinanceDashboardApp" folder in "FinanceDashboardApp" target */,
+				5BCD88F42F02D1890027A709 /* Exceptions for "FinanceDashboardApp" folder in "FinanceWidgetExtension" target */,
+			);
+			path = FinanceDashboardApp;
+			sourceTree = "<group>";
+		};
+		5B7638592F01C7E900717C54 /* FinanceDashboardAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinanceDashboardAppTests;
+			sourceTree = "<group>";
+		};
+		5B7638632F01C7E900717C54 /* FinanceDashboardAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinanceDashboardAppUITests;
+			sourceTree = "<group>";
+		};
+		5BCD88DA2F02CF8B0027A709 /* FinanceWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5BCD88EE2F02CF8D0027A709 /* Exceptions for "FinanceWidget" folder in "FinanceWidgetExtension" target */,
+			);
+			path = FinanceWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5B76383D2F01C7E800717C54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B76389A2F01C88E00717C54 /* FinanceDashboardAPI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B7638532F01C7E900717C54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B76385D2F01C7E900717C54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BCD88D22F02CF8B0027A709 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BCD88D92F02CF8B0027A709 /* SwiftUI.framework in Frameworks */,
+				5BCD88F62F02D1E00027A709 /* FinanceDashboardAPI.framework in Frameworks */,
+				5BCD88D72F02CF8B0027A709 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5B7638372F01C7E800717C54 = {
+			isa = PBXGroup;
+			children = (
+				5BCD88F22F02CFEB0027A709 /* FinanceWidgetExtension.entitlements */,
+				5B7638422F01C7E800717C54 /* FinanceDashboardApp */,
+				5B7638592F01C7E900717C54 /* FinanceDashboardAppTests */,
+				5B7638632F01C7E900717C54 /* FinanceDashboardAppUITests */,
+				5BCD88DA2F02CF8B0027A709 /* FinanceWidget */,
+				5B7638982F01C88E00717C54 /* Frameworks */,
+				5B7638412F01C7E800717C54 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5B7638412F01C7E800717C54 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5B7638402F01C7E800717C54 /* FinanceDashboardApp.app */,
+				5B7638562F01C7E900717C54 /* FinanceDashboardAppTests.xctest */,
+				5B7638602F01C7E900717C54 /* FinanceDashboardAppUITests.xctest */,
+				5BCD88D52F02CF8B0027A709 /* FinanceWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5B7638982F01C88E00717C54 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5BCD88F52F02D1E00027A709 /* FinanceDashboardAPI.framework */,
+				5B7638992F01C88E00717C54 /* FinanceDashboardAPI.framework */,
+				5BCD88D62F02CF8B0027A709 /* WidgetKit.framework */,
+				5BCD88D82F02CF8B0027A709 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5B76383F2F01C7E800717C54 /* FinanceDashboardApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B7638692F01C7E900717C54 /* Build configuration list for PBXNativeTarget "FinanceDashboardApp" */;
+			buildPhases = (
+				5B76383C2F01C7E800717C54 /* Sources */,
+				5B76383D2F01C7E800717C54 /* Frameworks */,
+				5B76383E2F01C7E800717C54 /* Resources */,
+				5B76389C2F01C88E00717C54 /* Embed Frameworks */,
+				5BCD88EF2F02CF8D0027A709 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BCD88E92F02CF8D0027A709 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5B7638422F01C7E800717C54 /* FinanceDashboardApp */,
+			);
+			name = FinanceDashboardApp;
+			packageProductDependencies = (
+			);
+			productName = FinanceDashboardApp;
+			productReference = 5B7638402F01C7E800717C54 /* FinanceDashboardApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5B7638552F01C7E900717C54 /* FinanceDashboardAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B76386E2F01C7E900717C54 /* Build configuration list for PBXNativeTarget "FinanceDashboardAppTests" */;
+			buildPhases = (
+				5B7638522F01C7E900717C54 /* Sources */,
+				5B7638532F01C7E900717C54 /* Frameworks */,
+				5B7638542F01C7E900717C54 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5B7638582F01C7E900717C54 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5B7638592F01C7E900717C54 /* FinanceDashboardAppTests */,
+			);
+			name = FinanceDashboardAppTests;
+			packageProductDependencies = (
+			);
+			productName = FinanceDashboardAppTests;
+			productReference = 5B7638562F01C7E900717C54 /* FinanceDashboardAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5B76385F2F01C7E900717C54 /* FinanceDashboardAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B7638712F01C7E900717C54 /* Build configuration list for PBXNativeTarget "FinanceDashboardAppUITests" */;
+			buildPhases = (
+				5B76385C2F01C7E900717C54 /* Sources */,
+				5B76385D2F01C7E900717C54 /* Frameworks */,
+				5B76385E2F01C7E900717C54 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5B7638622F01C7E900717C54 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5B7638632F01C7E900717C54 /* FinanceDashboardAppUITests */,
+			);
+			name = FinanceDashboardAppUITests;
+			packageProductDependencies = (
+			);
+			productName = FinanceDashboardAppUITests;
+			productReference = 5B7638602F01C7E900717C54 /* FinanceDashboardAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		5BCD88D42F02CF8B0027A709 /* FinanceWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BCD88EB2F02CF8D0027A709 /* Build configuration list for PBXNativeTarget "FinanceWidgetExtension" */;
+			buildPhases = (
+				5BCD88D12F02CF8B0027A709 /* Sources */,
+				5BCD88D22F02CF8B0027A709 /* Frameworks */,
+				5BCD88D32F02CF8B0027A709 /* Resources */,
+				5BCD88F82F02D1E00027A709 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5BCD88DA2F02CF8B0027A709 /* FinanceWidget */,
+			);
+			name = FinanceWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = FinanceWidgetExtension;
+			productReference = 5BCD88D52F02CF8B0027A709 /* FinanceWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5B7638382F01C7E800717C54 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					5B76383F2F01C7E800717C54 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					5B7638552F01C7E900717C54 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 5B76383F2F01C7E800717C54;
+					};
+					5B76385F2F01C7E900717C54 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 5B76383F2F01C7E800717C54;
+					};
+					5BCD88D42F02CF8B0027A709 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 5B76383B2F01C7E800717C54 /* Build configuration list for PBXProject "FinanceDashboardApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5B7638372F01C7E800717C54;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5B7638412F01C7E800717C54 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5B76383F2F01C7E800717C54 /* FinanceDashboardApp */,
+				5B7638552F01C7E900717C54 /* FinanceDashboardAppTests */,
+				5B76385F2F01C7E900717C54 /* FinanceDashboardAppUITests */,
+				5BCD88D42F02CF8B0027A709 /* FinanceWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5B76383E2F01C7E800717C54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B7638542F01C7E900717C54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B76385E2F01C7E900717C54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BCD88D32F02CF8B0027A709 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5B76383C2F01C7E800717C54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B7638522F01C7E900717C54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B76385C2F01C7E900717C54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BCD88D12F02CF8B0027A709 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5B7638582F01C7E900717C54 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5B76383F2F01C7E800717C54 /* FinanceDashboardApp */;
+			targetProxy = 5B7638572F01C7E900717C54 /* PBXContainerItemProxy */;
+		};
+		5B7638622F01C7E900717C54 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5B76383F2F01C7E800717C54 /* FinanceDashboardApp */;
+			targetProxy = 5B7638612F01C7E900717C54 /* PBXContainerItemProxy */;
+		};
+		5BCD88E92F02CF8D0027A709 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5BCD88D42F02CF8B0027A709 /* FinanceWidgetExtension */;
+			targetProxy = 5BCD88E82F02CF8D0027A709 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5B76386A2F01C7E900717C54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FinanceDashboardApp/FinanceDashboardApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinanceDashboardApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5B76386B2F01C7E900717C54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FinanceDashboardApp/FinanceDashboardApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinanceDashboardApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5B76386C2F01C7E900717C54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5B76386D2F01C7E900717C54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5B76386F2F01C7E900717C54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinanceDashboardApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinanceDashboardApp";
+			};
+			name = Debug;
+		};
+		5B7638702F01C7E900717C54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinanceDashboardApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinanceDashboardApp";
+			};
+			name = Release;
+		};
+		5B7638722F01C7E900717C54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinanceDashboardApp;
+			};
+			name = Debug;
+		};
+		5B7638732F01C7E900717C54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FinanceDashboardApp;
+			};
+			name = Release;
+		};
+		5BCD88EC2F02CF8D0027A709 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FinanceWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinanceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FinanceWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardApp.FinanceWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5BCD88ED2F02CF8D0027A709 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = FinanceWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JC76GUB86N;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FinanceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FinanceWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = erenaskin.FinanceDashboardApp.FinanceWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5B76383B2F01C7E800717C54 /* Build configuration list for PBXProject "FinanceDashboardApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B76386C2F01C7E900717C54 /* Debug */,
+				5B76386D2F01C7E900717C54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B7638692F01C7E900717C54 /* Build configuration list for PBXNativeTarget "FinanceDashboardApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B76386A2F01C7E900717C54 /* Debug */,
+				5B76386B2F01C7E900717C54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B76386E2F01C7E900717C54 /* Build configuration list for PBXNativeTarget "FinanceDashboardAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B76386F2F01C7E900717C54 /* Debug */,
+				5B7638702F01C7E900717C54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B7638712F01C7E900717C54 /* Build configuration list for PBXNativeTarget "FinanceDashboardAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B7638722F01C7E900717C54 /* Debug */,
+				5B7638732F01C7E900717C54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BCD88EB2F02CF8D0027A709 /* Build configuration list for PBXNativeTarget "FinanceWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BCD88EC2F02CF8D0027A709 /* Debug */,
+				5BCD88ED2F02CF8D0027A709 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5B7638382F01C7E800717C54 /* Project object */;
+}
